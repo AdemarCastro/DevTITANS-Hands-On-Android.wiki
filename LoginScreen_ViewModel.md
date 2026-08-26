@@ -1,6 +1,6 @@
 Realizei a criação das funções necessárias para que fucnione o que seria a configuração de Login para vincular com outras funcionalidades:
 
-* **-Login **
+* **-Login**
 * **-senha**
 * **-salvar informações**
 
