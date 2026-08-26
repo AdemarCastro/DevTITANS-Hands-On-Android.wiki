@@ -5,8 +5,6 @@ Realizei a criação das funções necessárias para que fucnione o que seria a 
 * **Login**
 * **senha**
 * **salvar informações**
-***
-
 
 Arquivo LoginViewModel.kt
 
