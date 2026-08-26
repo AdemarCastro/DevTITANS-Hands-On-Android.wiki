@@ -16,8 +16,8 @@ Sobre a preferencia, segui as recomendações contidas na task e os comentários
 
 Arquivo Preferences.kt
 
-**-preferenceInput -> para alterar Login**
-**-preferenceInput -> para alterar Senha**
-**-preferenceItem -> para preencer Login**
+* **-preferenceInput -> para alterar Login**
+* **-preferenceInput -> para alterar Senha**
+* **-preferenceItem -> para preencer Login**
 
 <img width="848" height="945" alt="image" src="https://github.com/user-attachments/assets/6706c570-f48f-44c3-af18-e06296dd901a" />
